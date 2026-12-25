@@ -163,7 +163,7 @@ h1, h2 {
 
 .book-cover {
     height: 300px;
-    background: #e9e1d4;
+    background: green;
     display: flex;
     align-items: center;
     justify-content: center;
