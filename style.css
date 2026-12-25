@@ -32,7 +32,7 @@ body {
 .logo {
     font-family: 'Playfair Display', serif;
     font-size: 23px;
-    font-weight: bold;
+    font-weight: green;
     color: var(--dark);
     text-decoration: none;
 }
@@ -109,14 +109,14 @@ h1, h2 {
 .hero-description {
     max-width: 500px;
     line-height: 1.9;
-    color: #666;
+    color: #10e261;
     margin-bottom: 30px;
 }
 
 .hero-decoration {
     width: 270px;
     height: 360px;
-    background: #e8dfd0;
+    background: #360c8f;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -163,7 +163,7 @@ h1, h2 {
 
 .book-cover {
     height: 300px;
-    background: green;
+    background: #09a3ce;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -201,7 +201,7 @@ h1, h2 {
 }
 
 .about-content p:not(.eyebrow) {
-    color: #c9c9c9;
+    color: #1f63c1;
     line-height: 1.9;
     margin-bottom: 15px;
 }
@@ -312,7 +312,7 @@ footer {
 
 .order-section {
     padding: 90px 20px;
-    background: purple;
+    background: #139f69;
 }
 
 .order-form {
