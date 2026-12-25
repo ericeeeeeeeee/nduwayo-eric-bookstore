@@ -219,7 +219,7 @@ h1, h2 {
 footer {
     padding: 30px 8%;
     background: var(--dark);
-    color: #ccc;
+    color: green;
     display: flex;
     justify-content: space-between;
     font-size: 13px;
@@ -312,7 +312,7 @@ footer {
 
 .order-section {
     padding: 90px 20px;
-    background: #f8f6f0;
+    background: purple;
 }
 
 .order-form {
